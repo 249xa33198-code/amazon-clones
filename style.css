@@ -1,0 +1,50 @@
+/* Reset some default styles */
+body {
+  background-color: #f3f3f3;
+  font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.card {
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  height: 200px;
+  object-fit: contain;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.btn-success {
+  background-color: #ff9900;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #e68a00;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+#cart-items .card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#cart-items .card h5, #cart-items .card p {
+  margin: 0;
+}
